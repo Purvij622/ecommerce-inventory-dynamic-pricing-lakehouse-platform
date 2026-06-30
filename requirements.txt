@@ -1,0 +1,9 @@
+pyspark
+pandas
+pyarrow
+delta-spark
+azure-storage-file-datalake
+azure-identity
+azure-core
+openpyxl
+numpy
